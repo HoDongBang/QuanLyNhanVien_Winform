@@ -1,0 +1,1 @@
+sqlcmd -E -S .\DESKTOP-K0T6RCJ -i data.sql

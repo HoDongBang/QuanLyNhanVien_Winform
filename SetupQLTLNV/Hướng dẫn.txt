@@ -1,0 +1,3 @@
+Hướng dẫn cài đặt phần mềm Quản lý tiền lương nhân viên
+Bước 1: Click đôi vào tập tin SetupData.bat để cài đặt cơ sở dữ liệu
+Bước 2: Mở thư mục Debug, Click đôi vào tập tin SetupQLTLNV.exe để cài ứng dụng
